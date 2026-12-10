@@ -1,15 +1,17 @@
 # Changelog
 
-## [3.3] — pacote local preparado
-- Adicionados cinco ícones genéricos de primeira etapa para os slots de habilidade.
-- Atualizados os nomes localizados dos controles de habilidade em português.
-- Criado DESIGN_DIRECTION.md para separar princípios de design e sistemas futuros.
-- Validações estáticas locais foram registradas; não houve teste dentro do Minecraft.
+## [1.0.0] — primeira versão pública
+- Primeira publicação documental, baseada na versão interna V3.7 Visual.
+- Base com seis frutas, Haki, raças/facções, NPCs, ilhas fixas, Log Pose, Diário Pirata e modelos 3D.
+- Problemas conhecidos documentados para orientar a próxima atualização.
+- O instalador `.mcaddon` ainda não foi anexado ao repositório nesta publicação.
+- Não houve validação final dentro do Minecraft em todos os sistemas nem medição conclusiva de desempenho mobile.
 
-## [3.2] — base anterior
-- Quatro frutas: Gomu, Mera, Hie e Ope.
-- Haki: Observação, Armamento e do Rei.
-- Progressão de fruta e despertar.
-- Perseguição da Marinha baseada em recompensa.
-- Pequenas ilhas procedurais próximas de costas.
-- Espadas raras em tesouros de naufrágios; sem receitas de fabricação.
+## Próxima versão planejada: [1.1.0] — ciclo interno V3.8
+- Corrigir posicionamento das estruturas de acordo com a superfície.
+- Corrigir visibilidade e posicionamento dos NPCs.
+- Corrigir o modo compacto da hotbar.
+- Desenvolver ícones individuais para cada habilidade.
+- Prototipar HUD mobile leve.
+- Revisar combate, balanceamento e efeitos.
+- Testar no Minecraft antes de publicar.

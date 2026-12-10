@@ -1,56 +1,44 @@
-# One Piece Bedrock Addon
+# One Piece Lite
 
-Projeto de addon inspirado no universo de **One Piece** para Minecraft Bedrock Edition. É um projeto de fã, não oficial e sem afiliação com os detentores da franquia.
+**Primeira versão pública: v1.0.0**  
+Baseada no pacote de desenvolvimento V3.7 Visual.
 
-> **Estado da publicação:** este primeiro commit contém a documentação e o planejamento. A pasta completa BP/RP e o arquivo instalável `.mcaddon` da V3.3 ainda não foram anexados ao repositório.
+Addon de fã inspirado em One Piece para Minecraft Bedrock Edition. Projeto não oficial, sem afiliação ou endosso dos titulares da franquia.
 
-## Visão geral
+> **Estado desta publicação:** o repositório apresenta a documentação da primeira versão pública. O arquivo instalável `.mcaddon` ainda não foi anexado nesta publicação. A V1.0.0 é uma versão inicial de teste, não uma versão final ou certificada.
 
-A proposta é transformar o addon em uma experiência RPG de exploração e combate, respeitando a identidade das habilidades da obra e mantendo atenção ao desempenho em dispositivos móveis.
+## Conteúdo da base V1.0.0
 
-### Sistemas já previstos na base V3.3
+A versão de desenvolvimento que serve de base para esta publicação inclui:
+- Seis Akuma no Mi: Gomu, Mera, Hie, Ope, Gura e Yami.
+- Cinco habilidades por fruta e sistema de despertar.
+- Haki da Observação, Armamento e do Rei.
+- Raças e facções jogáveis conforme a implementação da versão.
+- Marinha, piratas, revolucionários e sistema de recompensa.
+- Hotbar compacta/completa e ActionBar.
+- Cinco ilhas fixas construídas sob demanda.
+- Log Pose e Diário Pirata.
+- Modelos 3D para frutas e espadas.
 
-- **Akuma no Mi:** Gomu Gomu, Mera Mera, Hie Hie e Ope Ope.
-- **Haki:** Observação, Armamento e do Rei.
-- **Controles:** habilidades da fruta nos slots 1–5, Haki nos slots 6–8 e Log Pose no slot 9.
-- **Progressão:** experiência de fruta e habilidades de despertar.
-- **Marinha:** perseguição relacionada à recompensa do jogador.
-- **Exploração:** pequenas ilhas procedurais próximas de costas e águas rasas.
-- **Tesouros:** espadas raras como Wado Ichimonji, Enma e Yoru podem aparecer em tesouros de naufrágios; não são fabricáveis.
+Consulte o planejamento e as limitações em [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md) e [NEXT_STEPS.md](NEXT_STEPS.md).
 
-## Direção de desenvolvimento
+## Problemas conhecidos antes da próxima atualização
 
-O próximo ciclo prioriza ícones e controles que identifiquem a técnica e a fruta equipadas, em vez de ícones genéricos numerados. Também serão revisados feedback visual, efeitos de impacto, custos, recargas e desempenho mobile.
+A V1.0.0 ainda precisa de validação e correções em jogo:
+- Estruturas podem ser posicionadas abaixo do terreno.
+- Entidades/NPCs podem aparecer invisíveis ou dentro dos blocos.
+- O modo compacto da hotbar precisa de correção.
+- Os ícones das habilidades ainda não representam individualmente cada golpe.
+- O HUD visual mobile personalizado ainda não foi implementado.
+- Combate, balanceamento e efeitos precisam de testes e ajustes.
+- Desempenho em celulares não foi medido de forma conclusiva.
 
-Raças jogáveis (humanos, homens-peixe, minks, lunarianos e gigantes) estão no planejamento; **não devem ser consideradas implementadas** até aparecerem em uma versão funcional.
+A próxima versão de desenvolvimento será trabalhada como **V1.1.0 (ciclo V3.8)**, priorizando essas correções. A numeração V3.7 permanece apenas como referência interna de desenvolvimento.
 
-Consulte [DESIGN_DIRECTION.md](DESIGN_DIRECTION.md) e [NEXT_STEPS.md](NEXT_STEPS.md).
+## Testes e compatibilidade
 
-## Validação conhecida da V3.3
+As validações estáticas não substituem testes dentro do Minecraft. Compatibilidade, importação, comportamento das entidades, geração de estruturas, combate e desempenho precisam ser confirmados no jogo e nos dispositivos-alvo.
 
-Na preparação local anterior, foram registrados:
-- sintaxe dos scripts JavaScript verificada;
-- arquivos JSON validados;
-- referências de texturas verificadas;
-- integridade dos arquivos compactados verificada.
+## Projeto de fã
 
-**Não houve teste dentro do Minecraft Bedrock.** Portanto, compatibilidade em jogo, balanceamento real e desempenho em celulares ainda precisam ser confirmados.
-
-## Estrutura esperada
-
-Quando a fonte for anexada, a organização esperada é:
-
-```
-OnePieceLite_BP/   # Behavior Pack
-OnePieceLite_RP/   # Resource Pack
-README.md
-CHANGELOG.md
-DESIGN_DIRECTION.md
-NEXT_STEPS.md
-```
-
-## Contribuições
-
-Antes de implementar uma habilidade, preserve sua identidade na obra: conceito, passiva, técnicas, interação com cenário, fraquezas, despertar, custos e recargas devem ser definidos. Prefira efeitos curtos e leves a animações pesadas.
-
-Veja [CONTRIBUTING.md](CONTRIBUTING.md) quando as regras de contribuição forem publicadas.
+One Piece e seus elementos pertencem aos respectivos titulares. Este projeto é uma criação de fã e não deve ser apresentado como produto oficial. A distribuição pública pode estar sujeita a direitos autorais e às regras das plataformas.
